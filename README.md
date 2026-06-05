@@ -112,4 +112,4 @@ uv run python scripts/build_index.py
 
 ## Автор
 
-Решение домашнего задания: waleed (waleed.amawi.12@gmail.com)
+Решение домашнего задания: Амави Валид  (waleed.amawi.12@gmail.com)
