@@ -1,0 +1,33 @@
+# Окружение
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+pytest-cache-files-*
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Сырые данные (скачиваются с Kaggle локально)
+data/raw/rows.csv
+data/raw/archive.zip
+
+# Артефакты pipeline (генерируются скриптами)
+data/index/
+data/processed/*.jsonl
+
+# Секреты
+.env
+.env.*
+
+# IDE и ОС
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
